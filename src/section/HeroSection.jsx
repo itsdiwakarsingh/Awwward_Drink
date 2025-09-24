@@ -66,12 +66,12 @@ const HeroSection = () => {
           </div>
           <div
             style={{
-              clipPath: "pollygon(50% 0, 50% 0, 50% 100, 50% 100)",
+              clipPath: "polygon(50% 0, 50% 0, 50% 100, 50% 100)",
             }}
             className="hero-text-scroll"
           >
             <div className="hero-subtitle">
-              <h1>Protine + Caffine</h1>
+              <h1>Proteine + Caffine</h1>
             </div>
           </div>
           <h2>
